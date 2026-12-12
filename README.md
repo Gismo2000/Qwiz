@@ -1,70 +1,43 @@
-# Getting Started with Create React App
+# Qwiz — React Quiz
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An educational frontend project demonstrating a browser-based quiz with answer selection, scoring and answer review.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Multiple-choice questions from a local question bank (`src/questions.js`).
+- Answer selection using React state.
+- Score calculation and result display.
+- Optional display of correct answers.
 
-### `npm start`
+## Tech stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+JavaScript, React 18, HTML/CSS, npm, Create React App.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Run locally
 
-### `npm test`
+```bash
+git clone https://github.com/Gismo2000/Qwiz.git
+cd Qwiz
+npm ci
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Open `http://localhost:3000`. To create a production build, run `npm run build`.
 
-### `npm run build`
+## Project structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- `src/App.jsx` — application entry component.
+- `src/Quiz.js` — quiz state, answer handling and scoring.
+- `src/questions.js` — question bank.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Testing and limitations
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+`npm test` invokes the Create React App test runner. The existing test is a starter template and does not validate quiz behavior. This is a learning project, not a secure assessment system: answers are available in the frontend and there is no server-side scoring, authentication or persistent database.
 
-### `npm run eject`
+## Possible next steps
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Add unit tests for scoring and interaction tests for quiz completion.
+- Move questions and scoring to a Node.js API.
+- Add an assessment session model, database and access control.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Author: Wadim Ryl. Portfolio: https://wadimryl.netlify.app/

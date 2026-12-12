@@ -40,4 +40,9 @@ Open `http://localhost:3000`. To create a production build, run `npm run build`.
 - Move questions and scoring to a Node.js API.
 - Add an assessment session model, database and access control.
 
+### Manual check
+Choose one answer, change it and request the result. Only the last selection should count. Request the result again after changing a selection. The score updates on submission. Avoid duplicate question text because it is used as the answer key in state.
+
+This is a coursework example maintained by Wadim Ryl. Development was AI-assisted. Codex prepared the proposed scoring tests.
+
 Author: Wadim Ryl. Portfolio: https://wadimryl.netlify.app/
